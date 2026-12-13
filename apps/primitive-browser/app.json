@@ -30,6 +30,26 @@
   },
   "versions": [
     {
+      "version": "0.4.4",
+      "date": "2026-12-13",
+      "notes": "Bars and sheets respond while a page loads. A tap on empty page content shows or hides the bars as soon as the page answers. The menu and tabs sheets no longer show the previous sheet's picture first.",
+      "firmware": {
+        "min": "5.16.3",
+        "max": null
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/PrimitiveOS/kindle-primitive-browser/releases/download/v0.4.4/primitive-browser-0.4.4-armhf.zip",
+          "sha256": "3a7d92ee168161e4d1eb093bd5a218eb90344f6969f2386268a91b3d73d68ae3",
+          "size": 9704194
+        }
+      }
+    },
+    {
       "version": "0.3.0",
       "date": "2026-11-25",
       "notes": "Pages load without holding the screen: the bars, menus and settings respond while a page downloads and builds. The page is painted on its own thread, and the bars and sheets are drawn on a second one. Two page buttons held together restart Primitive Launcher. Known limit: a tap on the page itself waits for a paint in progress.",
