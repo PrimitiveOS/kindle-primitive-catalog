@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "primitive-ancient-empires",
+  "dir": "ancient-empires-1",
+  "name": "Ancient Empires",
+  "subtitle": "Turn-based strategy in seven missions",
+  "developer": {
+    "name": "Primitive AI"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "The first Ancient Empires, ported from its Android edition to a native Kindle app with the same rules, computer player, story and screens. Lead the seven-mission campaign, or fight on the skirmish maps against the computer or another person on the same Kindle.\n\nTap a unit to see where it can go and what it can attack, tap a square to move or a marked enemy to attack. Buy soldiers, archers, wizards and more in your castles, and take towns and castles for gold. Swipe to move the map and pinch or spread two fingers to zoom. Progress and settings are saved.\n\nA noncommercial fan project. The game's art, maps and texts come from the Android web edition (GNU GPL 3.0, installed with it); Ancient Empires belongs to its original makers.",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icon.png",
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.2.4",
+      "date": "2026-12-24",
+      "notes": "First Store release of the Rust port. Pinch to zoom out and spread to zoom in. Your own units have a solid outline and the computer's a dashed one.",
+      "firmware": {
+        "min": "5.16.3",
+        "max": null
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan/releases/download/v0.2.4/primitive-ancient-empires-0.2.4-armhf.zip",
+          "sha256": "9305a8ea3208f5eaab8fe15a7457b88564fa77906433657a00ff297c402fd2d7",
+          "size": 3429317
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    "shots/1.png",
+    "shots/2.png"
+  ]
+}

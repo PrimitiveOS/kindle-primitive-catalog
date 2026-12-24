@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "primitive-ancient-empires-ii",
+  "dir": "ancient-empires-fan",
+  "name": "Ancient Empires II",
+  "subtitle": "The sequel: 8 missions and a map editor",
+  "developer": {
+    "name": "Primitive AI"
+  },
+  "categories": [
+    "games"
+  ],
+  "description": "Ancient Empire: Strike Back, ported from its Android edition to a native Kindle app with the same rules, computer player, campaign and screens. Play the eight-mission campaign, 234 skirmish maps for two to four players (people or the computer), or maps you draw in the map editor.\n\nTap a unit to see its moves and targets; icons on the board show where to take a farm or castle, rebuild a ruined farm or open the store, and flags show whose buildings they are. Raise skeletons, poison with dire wolves, ruin farms with catapults. Save and load games, and play in English, Russian or Spanish. The original music plays through Bluetooth headphones.\n\nA noncommercial fan project. The game's art, maps, texts and music come from the Android web edition (GNU GPL 3.0, installed with it); Ancient Empires belongs to its original makers.",
+  "repo": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan",
+  "licence": "PolyForm-Noncommercial-1.0.0",
+  "source": "hosted",
+  "icon": "icon.png",
+  "changes": {
+    "network": false,
+    "stops_kindle_ui": false,
+    "starts_at_boot": false,
+    "root_filesystem": false,
+    "hooks": false
+  },
+  "versions": [
+    {
+      "version": "0.2.4",
+      "date": "2026-12-24",
+      "notes": "First Store release of the Rust port. Every map shows its own picture; the original's icons mark where to take a farm or castle, rebuild a ruin or open the store; flags show whose farms and castles they are. Pinch to zoom out and spread to zoom in.",
+      "firmware": {
+        "min": "5.16.3",
+        "max": null
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan/releases/download/v0.2.4/primitive-ancient-empires-ii-0.2.4-armhf.zip",
+          "sha256": "0a31768da463d763e6106769a60d3855c66113a9cff9a294bcfab25855aae9ab",
+          "size": 34069053
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    "shots/1.png",
+    "shots/2.png"
+  ]
+}
