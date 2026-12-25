@@ -24,6 +24,26 @@
   },
   "versions": [
     {
+      "version": "0.2.5",
+      "date": "2026-12-25",
+      "notes": "Installs in seconds: the game's art, maps and texts now come as one file the game reads in place, so Store installs 15 files instead of 1211 (0.2.4 took over 20 minutes). An update keeps your settings, progress, saved games and maps.",
+      "firmware": {
+        "min": "5.16.3",
+        "max": null
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan/releases/download/v0.2.5/primitive-ancient-empires-ii-0.2.5-armhf.zip",
+          "sha256": "a2752f02f4c73e42c07f8919cd6ba320907191fd535c969cb5d65f1df91e51db",
+          "size": 33627517
+        }
+      }
+    },
+    {
       "version": "0.2.4",
       "date": "2026-12-24",
       "notes": "First Store release of the Rust port. Every map shows its own picture; the original's icons mark where to take a farm or castle, rebuild a ruin or open the store; flags show whose farms and castles they are. Pinch to zoom out and spread to zoom in.",

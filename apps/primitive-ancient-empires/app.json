@@ -24,6 +24,26 @@
   },
   "versions": [
     {
+      "version": "0.2.5",
+      "date": "2026-12-25",
+      "notes": "Installs in seconds: the game's art, maps and texts now come as one file the game reads in place, so Store installs 5 files instead of 146. An update keeps your settings and progress.",
+      "firmware": {
+        "min": "5.16.3",
+        "max": null
+      },
+      "requires": {},
+      "tested_on": [
+        "KindleOasis3"
+      ],
+      "assets": {
+        "armhf": {
+          "url": "https://github.com/PrimitiveOS/kindle-primitive-ancient-empires-fan/releases/download/v0.2.5/primitive-ancient-empires-0.2.5-armhf.zip",
+          "sha256": "bbad06320f2a1425843434a8dff4fb5d807c0d891a3a0713e9ea81c87d421c7a",
+          "size": 3377363
+        }
+      }
+    },
+    {
       "version": "0.2.4",
       "date": "2026-12-24",
       "notes": "First Store release of the Rust port. Pinch to zoom out and spread to zoom in. Your own units have a solid outline and the computer's a dashed one.",
